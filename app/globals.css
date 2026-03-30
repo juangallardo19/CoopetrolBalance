@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* ================================================================
+   PALETA COOPETROL OFICIAL: Verde · Blanco · Amarillo · Negro
+   ================================================================ */
+:root {
+  --g-dark:    #071a07;   /* verde muy oscuro — secciones oscuras */
+  --g-dark2:   #0d220d;   /* verde oscuro 2 */
+  --g-main:    #1B5E20;   /* verde principal Coopetrol */
+  --g-mid:     #2E7D32;
+  --g-light:   #4CAF50;   /* verde claro — sobre fondo oscuro */
+  --g-pale:    #e8f5e9;   /* verde muy pálido — fondos alternos */
+  --gold:      #C4A800;   /* amarillo/oro — logo */
+  --gold-l:    #F9C02A;   /* amarillo claro — sobre verde oscuro */
+  --white:     #ffffff;
+  --black:     #0d1a0d;   /* negro con tinte verde */
+  --text:      #1a2a1a;   /* texto sobre blanco */
+  --text-muted:#4a6b4a;   /* texto secundario sobre blanco */
+}
+
+* { scroll-behavior: smooth; }
+
+body {
+  background: var(--white);
+  color: var(--text);
+  font-family: var(--font-body), sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display), sans-serif;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #e8f5e9; }
+::-webkit-scrollbar-thumb { background: #1B5E20; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #4CAF50; }
